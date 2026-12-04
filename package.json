@@ -84,7 +84,7 @@
     "typescript": "5.9.3",
     "vite": "8.4.0",
     "vitest": "5.1.2",
-    "vue": "3.5.46"
+    "vue": "3.5.47"
   },
   "lintStaged": {
     "*.{js,ts,mjs,md,json}": "pnpm eslint --fix"
